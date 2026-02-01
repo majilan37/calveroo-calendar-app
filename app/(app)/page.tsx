@@ -1,9 +1,3 @@
-import Image from "next/image";
-
 export default function Home() {
-  return (
-    <div className="">
-     <h1>Hello world</h1>
-    </div>
-  );
+  return <div className="min-h-screen bg-white dark:bg-zinc-900"></div>;
 }
